@@ -1,5 +1,5 @@
-***REMOVED***
-***REMOVED***
-***REMOVED***
-            token: ***REMOVED***
-***REMOVED***
+spring:
+    cloud:
+        vault:
+            token: not token
+            enabled: true
