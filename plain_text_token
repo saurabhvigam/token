@@ -1,1 +1,5 @@
-This file is intentionally free of credentials.
+spring:
+    cloud:
+        vault:
+            token: hvs.1234567890abcdef12345678
+            enabled: true
