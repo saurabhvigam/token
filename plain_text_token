@@ -1,5 +1,5 @@
 spring:
     cloud:
         vault:
-            token: hvs.1234567890abcdef12345678
+            token: not token
             enabled: true
